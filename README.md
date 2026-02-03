@@ -72,7 +72,7 @@ admin  12345678
 * MySQL >= 5.8
 * Maven >= 3.1.1
 
-### 演示图
+### Screenshots
 ![](https://cdn.fingerchar.com/images/show1.png)
 
 ![](https://cdn.fingerchar.com/images/show2.png)
